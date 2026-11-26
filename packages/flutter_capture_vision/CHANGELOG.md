@@ -1,3 +1,9 @@
+# 0.2.2
+
+* Desktop: the vendored Dynamsoft Capture Vision SDK on Windows, Linux, and macOS moves from 3.6.5000 to 3.6.6000. No API changes — the release only adds `IsInverted()` to the barcode result interfaces.
+* Web stays on the self-hosted 3.6.5000 JS/WASM bundle; `dynamsoft-capture-vision-bundle` 3.6.6000 has not been published to npm yet. Android and iOS are unchanged.
+* Requires `flutter_capture_vision_macos` ^0.2.1, `flutter_capture_vision_windows` ^0.2.1, and `flutter_capture_vision_linux` ^0.2.1.
+
 # 0.2.1
 
 * Web: update the self-hosted `dynamsoft-capture-vision-bundle` from 3.6.3200 to 3.6.5000 (patch release: the license no longer expires on long-lived pages, Camera Enhancer fixes, third-party security updates). No API changes.

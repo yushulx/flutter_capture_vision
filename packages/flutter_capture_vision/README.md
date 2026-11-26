@@ -105,10 +105,10 @@ Each platform package compiles against — or vendors — the current Dynamsoft 
 | --- | --- | --- |
 | Android | `com.dynamsoft:mrzscannerbundle` | 3.6.2000 |
 | iOS | `DynamsoftMRZScannerBundle` | 3.6.2000 |
-| Web | `dynamsoft-capture-vision-bundle` (WASM, self-hosted) | 3.6.3200 |
-| Windows | Dynamsoft Capture Vision desktop bundle | 3.6.5000 |
-| macOS | Dynamsoft Capture Vision desktop bundle (universal2) | 3.6.5000 |
-| Linux | Dynamsoft Capture Vision desktop bundle (x64 and arm64) | 3.6.5000 |
+| Web | `dynamsoft-capture-vision-bundle` (WASM, self-hosted) | 3.6.5000 |
+| Windows | Dynamsoft Capture Vision desktop bundle | 3.6.6000 |
+| macOS | Dynamsoft Capture Vision desktop bundle (universal2) | 3.6.6000 |
+| Linux | Dynamsoft Capture Vision desktop bundle (x64 and arm64) | 3.6.6000 |
 
 The MRZ Scanner bundle used on Android and iOS is a superset of the Capture Vision bundle: it also ships the MRZ neural models and the `mrzscanner-mobile-templates.json` template document, without which the built-in MRZ templates return no results. The desktop and web packages vendor the same templates, models, and parser resources inside the package, so no separate download or CDN script is required.
 
