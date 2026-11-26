@@ -6,7 +6,7 @@ Endorsed `default_package` for the facade — you normally depend only on `flutt
 
 ## Implementation notes
 
-- C++ plugin over the Dynamsoft Capture Vision desktop SDK 3.6.5000 (`CCaptureVisionRouter`), with x64 and arm64 libraries plus the full resource set (Templates, Models, ParserResources, root `.data` files) vendored into this package.
+- C++ plugin over the Dynamsoft Capture Vision desktop SDK 3.6.6000 (`CCaptureVisionRouter`), with x64 and arm64 libraries plus the full resource set (Templates, Models, ParserResources, root `.data` files) vendored into this package.
 - All channel operations run on a dedicated serial worker thread; replies are posted back through the main GLib context.
 - CMake selects the library matching the target architecture, installs everything under the bundle's `lib/` with `$ORIGIN` rpath, and installs the resource directories next to the executable. After `flutter build linux`, verify with `ldd` that bundled libraries resolve from the bundle.
 - Default task → template mapping: `barcode` → `ReadBarcodes_Default`, `mrz` → `ReadPassportAndId`, `documentDetection` → `DetectDocumentBoundaries_Default`. Custom names from imported settings JSON are passed through unchanged.
